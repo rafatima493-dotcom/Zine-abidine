@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Fondamental -->
+    <title>ZINE ABIDINE | Lavage à Domicile kénitra | Lavage premium & Maroc</title>
+    <meta name="description" content="ZINE ABIDINE : Le meilleur service de lavage auto à domicille à kénitra. Lavage Premium, Wash Car, et nettoyage professionnel . Commandez via WhatsApp !">
+    <meta name="keywords" content="lavage domicile Kénitra, wash car, lavage kénitra, lavage maroc, nettoyage voiture domicile Kénitra, ZINE ABIDINE">
+    <meta name="author" content="Zine abidine">
+    <link rel="canonical" href="https://Zine-abidine.com/">
+
+    <!-- Social Media (Open Graph) -->
+    <meta property="og:title" content="Zine abidine - Lavage Auto à Domicile Premium à kénitra">
+    <meta property="og:description" content="Une voiture propre sans bouger de chez vous. Lavage premium et services experts à kénitra.">
+    <meta property="og:image" content="lavage.jpeg">
+    <meta property="og:url" content="https://Zine-abidine.com/">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            scroll-behavior: smooth; 
+            overflow-x: hidden;
+            background-color: #000000;
+        }
+        
+        /* Background Hero Fix Mobile */
+        .hero-section { 
+            background: linear-gradient(rgba(141, 0, 0, 0.379), rgba(255, 149, 0, 0.463)), 
+            url(lavage.jpeg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            z-index: 20;
+            
+        }
+
+        @media (max-width: 768px) {
+            .hero-section { background-attachment: scroll; }
+        }
+
+        /* Animation Arrière-plan (Eau, Savon, Voitures) */
+        #bg-animation-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            bottom: -100px;
+            opacity: 0;
+            animation: float-up linear infinite;
+            color: #ff6a00; /* Blue-500 */
+            filter: blur(0.5px);
+        }
+
+        @keyframes float-up {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.2; }
+            90% { opacity: 0.2; }
+            100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Animation FEU ET VAPEUR (Pack Premium) */
+        @keyframes fire-steam-glow {
+            0% { 
+                box-shadow: 0 0 15px rgba(245, 102, 0, 0.833), 0 -5px 20px rgba(255, 255, 255, 0.1); 
+                border-color: #f97316;
+            }
+            50% { 
+                box-shadow: 0 -10px 35px rgba(255, 89, 0, 0.734), 0 -20px 50px rgba(200, 200, 200, 0.4); 
+                border-color: #ff8c00;
+                transform: scale(1.05);
+            }
+            100% { 
+                box-shadow: 0 0 15px rgba(249, 115, 22, 0.5), 0 -5px 20px rgba(255, 255, 255, 0.1); 
+                border-color: #ff5e00;
+            }
+        }
+
+        .premium-fire-steam {
+            animation: fire-steam-glow 3s infinite ease-in-out;
+            position: relative;
+            background: rgb(255, 255, 255);
+            z-index: 30;
+        }
+
+        /* Effet de vapeur montante sur le bouton ou la carte */
+        .premium-fire-steam::before {
+            content: "";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 40px;
+            background: radial-gradient(ellipse at center, rgb(255, 124, 1) 0%, transparent 70%);
+            filter: blur(10px);
+            pointer-events: none;
+            animation: steam-drift 4s infinite alternate;
+        }
+
+        @keyframes steam-drift {
+            from { opacity: 0.3; transform: translateX(-55%) translateY(0); }
+            to { opacity: 0.6; transform: translateX(-45%) translateY(-10px); }
+        }
+
+        @keyframes custom-bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-soft-bounce {
+            animation: custom-bounce 3s infinite ease-in-out;
+        }
+
+        section { position: relative; z-index: 10; }
+    </style>
+</head>
+<body class="text-blue-100">
+
+    <!-- Arrière-plan avec animation flottante -->
+    <div id="bg-animation-container"></div>
+
+    <!-- Header -->
+    <header class="bg-black/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2 text-orange-700 font-bold text-2xl tracking-tight">
+                <i class="fas fa-car-wash" aria-hidden="true"></i>
+                <span>Zine abidine</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium">
+                <a href="#services" class="hover:text-orange-600 transition">Services</a>
+                <a href="#about" class="hover:text-orange-600 transition">À Propos</a>
+            </div>
+            <a href="https://wa.me/212673992675" target="_blank" rel="noopener noreferrer" class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2 rounded-full font-bold transition-all flex items-center gap-2 shadow-lg shadow-orange-200">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white py-24 md:py-32 px-6">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Lavage Domicile kénitra <br><span class="text-orange-600 text-3xl md:text-5xl uppercase tracking-widest">Lavage à Domicile Premium</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-12 text-blue-50 max-w-2xl mx-auto font-light">
+                Spécialiste du <strong>Wash Car</strong> et du lavage kénitrais. Une propreté irréprochable sans bouger de chez vous.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="https://wa.me/212673992675?text=Bonjour Zine abidine, je souhaite commander un lavage" target="_blank" rel="noopener noreferrer" class="bg-white text-orange-900 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-blue-50 transition-all shadow-xl hover:-translate-y-1">
+                    Commander mon Lavage
+                </a>
+                <a href="#services" class="bg-white-600/20 text-orange backdrop-orange-sm border-2 border-white/40 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-white/20 transition-all">
+                    Tarifs Lavage Maroc
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="about" class="py-16 bg-white/70 backdrop-blur-sm">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-clock"></i></div>
+                    <h2 class="text-xl font-bold mb-2">Lavage Domicile Rapide</h2>
+                    <p class="text-gray-600 text-sm">Nous intervenons rapidement pour votre lavage domicile kénitra, chez vous ou au bureau.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-hand-sparkles"></i></div>
+                    <h2 class="text-xl font-bold mb-2">Lavage kénitrais Expert</h2>
+                    <p class="text-gray-600 text-sm">Une expertise locale avec des standards internationaux de Wash Car pour votre véhicule.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4"><i class="fas fa-mobile-alt"></i></div>
+                    <h2 class="text-xl font-bold mb-2">Commande Facile</h2>
+                    <p class="text-gray-600 text-sm">Le meilleur du lavage Maroc accessible en un clic via notre bouton WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-6 bg-gray-50/40 backdrop-blur-sm">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nos Services de Lavage Maroc</h2>
+                <div class="h-1.5 w-24 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Lavage Silver -->
+                <div class="bg-white/50 p-8 rounded-3xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all flex flex-col">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-14 h-14 bg-gray-100 text-black-600 rounded-2xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <div class="text-3xl font-black text-gray">100<span class="text-blue font-bold">DH</span></div>
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-4">Lavage Silver</h3>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Lavage extérieur complet</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Nettoyage intérieur soigné</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Aspirateur professionnel</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Nettoyage des jantes</li>
+                    </ul>
+                    <a href="https://wa.me/212673992675?text=Je veux le pack Silver (100DH)" target="_blank" rel="noopener noreferrer" class="block text-center bg-gray-800 text-white py-4 rounded-xl font-bold hover:bg-gray-700 transition">Choisir Silver</a>
+                </div>
+
+                <!-- Lavage Gold (FEU ET VAPEUR) -->
+                <div class="bg-white/50 p-8 rounded-3xl premium-fire-steam border-2 relative scale-105 z-20 flex flex-col">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-orange-600 text-white px-6 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest text-center whitespace-nowrap shadow-lg flex items-center gap-2">
+                        <i class="fas fa-fire-alt"></i> Pack Premium <i class="fas fa-wind"></i>
+                    </div>
+                    <div class="flex justify-between items-start mb-6 text-orange-600">
+                        <div class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-3xl font-black">150<span class="text-sm font-bold">DH</span></div>
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-4">Lavage Gold</h3>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow text-sm">
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Lavage Complet Expert</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Parfumage habitacle luxe</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Dégraissage jantes approfondi</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Traitement protecteur plastiques</li>
+                    </ul>
+                    <a href="https://wa.me/212673992675?text=Je veux le pack Gold (150DH)" target="_blank" rel="noopener noreferrer" class="block text-center bg-orange-600 text-white py-4 rounded-xl font-bold hover:bg-orange-700 transition shadow-lg shadow-orange-200">Choisir Gold</a>
+                </div>
+
+                <!-- Lavage Platinum -->
+                <div class="bg-white/50 p-8 rounded-3xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all flex flex-col">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-14 h-14 bg-yellow-100 text-yellow-600 rounded-2xl flex items-center justify-center text-2xl">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="text-3xl font-black text-gray-800">500<span class="text-sm font-bold">DH</span></div>
+                    </div>
+                    <h3 class="text-2xl font-extrabold mb-4">Lavage Platinum</h3>
+                    <ul class="text-gray-600 space-y-3 mb-8 flex-grow text-sm">
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Tout le pack Gold inclus</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> <strong>Polissage Carrosserie</strong></li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Nettoyage moteur expert</li>
+                        <li><i class="fas fa-check text-yellow-500 mr-2"></i> Shampoing sièges & tapis</li>
+                    </ul>
+                    <a href="https://wa.me/212673992675?text=Je veux le pack Platinum (500DH)" target="_blank" rel="noopener noreferrer" class="block text-center bg-yellow-600 text-white py-4 rounded-xl font-bold hover:bg-yellow-700 transition shadow-lg shadow-yellow-100 text-black">Choisir Platinum</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white-900 text-white py-16 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl font-bold mb-6">Prêt pour un Wash Car à kénitra ?</h2>
+            <p class="mb-10 text-gray-400">Zine abidine : L'expert du lavage à domicile premium à kénitra . Contactez-nous sur WhatsApp 7j/7.</p>
+            
+            <div class="bg-black-800 p-8 rounded-3xl border border-black-700 inline-block mb-10">
+                <p class="text-gray-400 mb-2 uppercase tracking-widest text-xs font-bold">Lavage Maroc - Contact</p>
+                <p class="text-2xl md:text-3xl font-mono font-bold text-white tracking-widest">+212 673 992 675</p>
+            </div>
+
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="https://wa.me/212673992675" target="_blank" rel="noopener noreferrer" class="bg-green-500 p-4 rounded-full text-2xl hover:bg-white-600 transition shadow-lg" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/zin_el_abidine_lavage_auto?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="bg-pink-600 p-4 rounded-full text-2xl hover:bg-pink-700 transition shadow-lg" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <p class="text-gray-500 text-sm">© 2026 Zine abidine - Expert Lavage à Domicile kénitra & Maroc.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/212673992675" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 active:scale-95 transition-all z-[100] animate-soft-bounce" aria-label="Contact WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Générateur d'éléments flottants (Eau, Savon, Voitures)
+        const bgContainer = document.getElementById('bg-animation-container');
+        const iconClasses = [
+            'fas fa-soap',
+            'fas fa-droplet',
+            'fas fa-car-side',
+            'fas fa-wind',
+            'fas fa-sparkles'
+        ];
+
+        function createFloatingIcon() {
+            const iconWrap = document.createElement('div');
+            iconWrap.className = 'floating-element';
+            
+            const icon = document.createElement('i');
+            icon.className = iconClasses[Math.floor(Math.random() * iconClasses.length)];
+            
+            iconWrap.appendChild(icon);
+            
+            const startX = Math.random() * 100; // Position horizontale aléatoire
+            const duration = 15 + Math.random() * 15; // Durée entre 15 et 30s
+            const size = 1 + Math.random() * 2; // Taille entre 1 et 3rem
+            const delay = Math.random() * 20; // Délai de départ aléatoire
+
+            iconWrap.style.left = startX + 'vw';
+            iconWrap.style.fontSize = size + 'rem';
+            iconWrap.style.animationDuration = duration + 's';
+            iconWrap.style.animationDelay = '-' + delay + 's';
+
+            bgContainer.appendChild(iconWrap);
+        }
+
+        // Création initiale de 20 icônes
+        window.addEventListener('load', () => {
+            for(let i = 0; i < 20; i++) {
+                createFloatingIcon();
+            }
+        });
+    </script>
+</body>
+</html>
